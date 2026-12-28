@@ -1,0 +1,18 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "powerbeans/player",
+	"title": "Powerbeans player",
+	"category": "widgets",
+	"icon": "controls-volumeon",
+	"description": "Shows the audio player for this post. Hidden until audio is generated.",
+	"keywords": [ "audio", "listen", "player" ],
+	"textdomain": "powerbeans-text-to-speech",
+	"supports": {
+		"html": false,
+		"multiple": false,
+		"reusable": false,
+		"customClassName": false
+	},
+	"editorScript": "powerbeans-player-block"
+}
